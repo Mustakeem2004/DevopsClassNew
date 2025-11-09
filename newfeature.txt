@@ -1,2 +1,6 @@
+<<<<<<< HEAD
 this is new feature
 seconf line added
+=======
+this is new feature
+>>>>>>> malik
