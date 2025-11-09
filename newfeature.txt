@@ -1,6 +1,14 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 this is new feature
 =======
 this is new feature
 seconf line added
 >>>>>>> main
+=======
+this is new feature
+seconf line added
+=======
+this is new feature
+>>>>>>> malik
+>>>>>>> jatin
