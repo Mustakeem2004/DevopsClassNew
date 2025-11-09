@@ -1,1 +1,6 @@
+<<<<<<< HEAD
 this is new feature
+=======
+this is new feature
+seconf line added
+>>>>>>> main
